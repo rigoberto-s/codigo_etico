@@ -791,7 +791,7 @@
         <tr><td>canvas-confetti v1.9.3</td><td>Efecto de confeti</td><td>Kiril Vatev</td><td>ISC · <code>vendor/LICENSE-canvas-confetti.txt</code></td></tr>
         <tr><td>Tipografía Nunito</td><td>Fuente de todo el juego</td><td>The Nunito Project Authors</td><td>SIL Open Font License 1.1 · <code>vendor/fonts/OFL-nunito.txt</code></td></tr>
         <tr><td>Efectos de sonido</td><td>Retroalimentación auditiva</td><td>Generados por código propio (Web Audio API)</td><td>MIT (parte de este proyecto)</td></tr>
-        <tr><td>Asistente de IA (Claude, de Anthropic)</td><td>Apoyo en programación y redacción; el contenido fue revisado por el equipo</td><td>—</td><td>Declaración de uso de IA</td></tr>
+        <tr><td>Asistente de IA (Claude, de Anthropic)</td><td>Herramienta de apoyo y guía en el desarrollo del código y la redacción del contenido; el equipo dirigió el proyecto, definió los temas con base en el temario y revisó el contenido</td><td>—</td><td>Declaración de uso de IA</td></tr>
       </table></div>
 
       <h2>${ic("file-text")} Aviso de privacidad</h2>

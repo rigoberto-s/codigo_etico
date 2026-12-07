@@ -7,8 +7,10 @@
 | Nunito (tipografía) | Fuente del juego | The Nunito Project Authors | SIL Open Font License 1.1 | `vendor/fonts/OFL-nunito.txt` |
 | Efectos de sonido | Retroalimentación auditiva | Generados por código propio (Web Audio API) | MIT | `LICENSE` |
 
-**Declaración de uso de IA:** en el desarrollo se usó un asistente de IA (Claude, de
-Anthropic) como apoyo en programación y redacción. El equipo revisó el contenido.
+**Declaración de uso de IA:** se usó un asistente de IA (Claude, de Anthropic) como
+herramienta de apoyo y guía en el desarrollo del código y la redacción del contenido.
+El equipo dirigió el proyecto, definió los temas con base en el temario de la
+asignatura y revisó el contenido.
 
 Fuentes legales consultadas: Constitución Política de los Estados Unidos Mexicanos,
 LFPDPPP (DOF 20/03/2025), Ley Federal del Derecho de Autor, Ley Federal de Protección
