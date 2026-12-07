@@ -16,7 +16,7 @@
 const PROJECT = {
   name: "Código Ético",
   tagline: "La ruta del ingeniero responsable",
-  team: ["Integrante 1", "Integrante 2", "Integrante 3", "Integrante 4"],
+  team: ["Rigoberto Sánchez Jiménez", "Ricardo Jaciel Loza Chávez", "Miguel Emiliano Basilio Gardea"],
   group: "Grupo ___",
   subject: "Ética y Legislación en Tecnologías de la Información (E-ELTI-3)",
   teacher: "Mtra. Iris Nayeli Corona Aceves",
